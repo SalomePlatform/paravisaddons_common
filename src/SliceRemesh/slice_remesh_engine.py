@@ -25,9 +25,9 @@ import tempfile
 import os
 
 def Remesh(in_mesh_path, out_mesh_path, constant_size):
-    from salome.kernel import salome
+    import salome
     salome.salome_init()
-    from salome.kernel import SMESH, SALOMEDS
+    import SMESH, SALOMEDS
     from salome.smesh import smeshBuilder
     smesh = smeshBuilder.New()
 
